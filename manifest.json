@@ -3,6 +3,7 @@
   "name": "シンプルブックマーク☆",
   "version": "1.0",
   "description": "選んだフォルダの一番上に保存する、最速ブックマークツール。",
+  "homepage_url": "https://github.com/KinaPPP/simple-bookmark-star", // ★ここを追加
   "permissions": [
     "bookmarks",
     "storage",
