@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 400px; font-family: sans-serif; font-size: 13px; padding: 15px; margin: 0; color: #333; background: #fdfdfd; }
+    .input-group { margin-bottom: 12px; }
+    .input-row { display: flex; align-items: center; margin-bottom: 8px; }
+    .input-row label { width: 50px; color: #5f6368; }
+    .input-row input { flex: 1; padding: 8px; border: 1px solid #ced4da; border-radius: 4px; font-size: 13px; outline: none; }
+    .input-row input:focus { border: 2px solid #00796b; padding: 7px; }
+    
+    #tree-container { height: 300px; overflow-y: auto; border: 1px solid #dadce0; border-radius: 4px; padding: 8px; background: #fff; margin-bottom: 15px; }
+    
+    /* ツリーUI */
+    details { margin-left: 15px; }
+    summary, .folder-item { padding: 6px; cursor: pointer; user-select: none; border-radius: 4px; display: flex; align-items: center; }
+    summary:hover, .folder-item:hover { background-color: #f1f3f4; }
+    .selected { background-color: #e2f2f0 !important; color: #00796b; font-weight: bold; }
+    .folder-icon { margin-right: 8px; }
+
+    /* フッター：ボタン配置のこだわり */
+    .footer { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+    .footer-right { display: flex; gap: 10px; }
+    
+    /* ボタンのサイズとデザインの統一 */
+    button { 
+      width: 110px; 
+      height: 36px;
+      border-radius: 18px; 
+      border: 1px solid #dadce0; 
+      background: #fff; 
+      cursor: pointer; 
+      font-size: 13px; 
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    button:hover { background: #f8f9fa; }
+    
+    #btn-save { background-color: #00796b; color: #fff; border: none; }
+    #btn-save:hover { background-color: #00695c; }
+    #btn-cancel { border: none; color: #00796b; background: transparent; }
+    #btn-cancel:hover { background-color: #f1f3f4; }
+  </style>
+</head>
+<body>
+  <div class="input-group">
+    <div class="input-row">
+      <label>名前</label>
+      <input type="text" id="bm-title">
+    </div>
+    <div class="input-row">
+      <label>URL</label>
+      <input type="text" id="bm-url">
+    </div>
+  </div>
+  
+  <div id="tree-container"></div>
+  
+  <div class="footer">
+    <button id="btn-new-folder">新しいフォルダ</button>
+    
+    <div class="footer-right">
+      <button id="btn-save">保存</button>
+      <button id="btn-cancel">キャンセル</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

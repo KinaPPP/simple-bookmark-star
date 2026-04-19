@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "シンプルブックマーク☆",
+  "version": "1.0",
+  "description": "選んだフォルダの一番上に保存する、最速ブックマークツール。",
+  "permissions": [
+    "bookmarks",
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "一番上にブックマークを追加"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
